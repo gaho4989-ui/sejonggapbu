@@ -107,8 +107,8 @@ button { font: inherit; color: inherit; }
   content: ""; position: absolute; inset: 10px; pointer-events: none;
   border: 1px solid rgba(217, 174, 85, .38); border-radius: 4px;
 }
-.hero-inner { position: relative; max-width: 1120px; margin: 0 auto; padding: 16px 20px 30px; }
-.hero-top { display: flex; align-items: center; justify-content: space-between; gap: 12px; padding: 4px 0 22px; }
+.hero-inner { position: relative; max-width: 1120px; margin: 0 auto; padding: 16px 20px 34px; }
+.hero-top { display: flex; align-items: center; justify-content: space-between; gap: 12px; padding: 4px 0 20px; }
 .brand { display: inline-flex; align-items: center; gap: 10px; text-decoration: none; color: var(--cream); min-height: 44px; min-width: 0; }
 .brand-text { display: flex; flex-direction: column; line-height: 1.25; }
 .brand-text strong { font-family: Hahmlet, serif; font-size: 18px; letter-spacing: .01em; }
@@ -129,8 +129,9 @@ button { font: inherit; color: inherit; }
 .hero-nav a:hover { color: var(--cream); background: rgba(246, 240, 223, .09); }
 @media (min-width: 960px) { .hero-nav { display: flex; } }
 
-.hero-grid { display: grid; grid-template-columns: 1fr; gap: 24px; align-items: end; }
-@media (min-width: 880px) { .hero-grid { grid-template-columns: 1.25fr .9fr; gap: 36px; padding-top: 12px; } }
+.hero-grid { padding-top: 8px; }
+.hero-copy { max-width: 640px; }
+@media (min-width: 880px) { .hero-grid { padding-top: 22px; } .hero-inner { padding-bottom: 52px; } }
 .hero-kicker {
   display: inline-block; font-size: 13px; font-weight: 700; letter-spacing: .08em;
   color: var(--brass-2); margin-bottom: 10px;
@@ -141,23 +142,6 @@ button { font: inherit; color: inherit; }
 .hero-actions { display: flex; flex-wrap: wrap; gap: 9px; margin-top: 20px; }
 .hero-actions .btn { flex: 1 1 auto; }
 @media (min-width: 560px) { .hero-actions .btn { flex: 0 0 auto; } }
-
-.hero-plate {
-  position: relative; z-index: 1;
-  background: rgba(8, 28, 21, .55);
-  border: 1.5px solid rgba(217, 174, 85, .6); border-radius: 12px;
-  padding: 6px 16px 8px;
-  box-shadow: inset 0 0 0 4px rgba(8, 28, 21, .35), 0 24px 40px -30px #000;
-  -webkit-backdrop-filter: blur(2px);
-  backdrop-filter: blur(2px);
-}
-.hero-plate::before {
-  content: ""; display: block; height: 3px; width: 44px; background: var(--brass-2); margin: 0 0 4px;
-}
-.plate-row { display: grid; grid-template-columns: 74px 1fr; gap: 10px; padding: 8px 0; border-bottom: 1px dashed rgba(217, 174, 85, .28); font-size: 13.5px; }
-.plate-row:last-child { border-bottom: 0; }
-.plate-row span { color: var(--brass-2); font-weight: 700; letter-spacing: .04em; font-size: 12.5px; }
-.plate-row strong { color: var(--cream); font-weight: 600; line-height: 1.45; }
 
 .hero-art {
   position: absolute; right: -40px; bottom: -6px; width: 360px; max-width: 70vw;
@@ -557,7 +541,7 @@ button { font: inherit; color: inherit; }
   </defs>
 </svg>
 
-<!-- ===================== 히어로 · 사무소 안내 ===================== -->
+<!-- ===================== 히어로 ===================== -->
 <header class="hero" id="hero">
   <svg class="hero-art" viewBox="0 0 460 360" aria-hidden="true" focusable="false">
     <defs>
@@ -605,16 +589,6 @@ button { font: inherit; color: inherit; }
           <a class="btn btn-ghost-cream js-sms" data-sms-focus="contact" href="sms:01094377027"><svg aria-hidden="true"><use href="#i-chat"/></svg>문자 문의</a>
           <a class="btn btn-ghost-cream" href="#contact"><svg aria-hidden="true"><use href="#i-form"/></svg>매물 접수</a>
         </div>
-      </div>
-
-      <div class="hero-plate" aria-label="사무소 안내">
-        <div class="plate-row"><span>상호</span><strong>세종갑부부동산중개</strong></div>
-        <div class="plate-row"><span>대표</span><strong>정은선 · 공인중개사</strong></div>
-        <div class="plate-row"><span>등록번호</span><strong class="mono">제 36110-2021-00211 호</strong></div>
-        <div class="plate-row"><span>주소</span><strong>세종특별자치시 달빛로 211,<br>범지기마을 10단지 1동 상가 104호</strong></div>
-        <div class="plate-row"><span>사무실</span><strong class="mono">044-862-1863</strong></div>
-        <div class="plate-row"><span>팩스</span><strong class="mono">044-864-1863</strong></div>
-        <div class="plate-row"><span>이메일</span><strong>gaho4989@gmail.com</strong></div>
       </div>
     </div>
   </div>
